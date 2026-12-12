@@ -1,0 +1,7 @@
+{
+  "_readme": "Controls where recipe flattening stops. An item is a 'base material' (the expansion stops) when: it has no craftable/forgeable recipe, OR its id starts with a stopPrefix (e.g. ENCHANTED_), OR it is in alwaysStop. Items in alwaysExpand are always broken down. Enchanted *_BLOCK items are split into their enchanted ingredient when 'expandEnchantedBlocks' is true (can be toggled in the app).",
+  "stopPrefixes": ["ENCHANTED_"],
+  "expandEnchantedBlocks": true,
+  "alwaysStop": ["SKYBLOCK_COIN"],
+  "alwaysExpand": []
+}
